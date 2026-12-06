@@ -1,0 +1,7 @@
+{
+    "ear_threshold": 0.21,
+    "mar_threshold": 0.55,
+    "head_threshold": 17.0,
+    "alarm_enabled": true,
+    "show_landmarks": true
+}

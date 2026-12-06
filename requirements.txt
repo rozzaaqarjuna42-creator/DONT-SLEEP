@@ -1,0 +1,7 @@
+opencv-python
+numpy
+mediapipe==0.10.21
+scikit-fuzzy
+pySide6
+reportlab
+networkx
